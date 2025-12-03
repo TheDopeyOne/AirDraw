@@ -1,0 +1,7 @@
+{
+  "name": "AIR DRAW - Creative Studio",
+  "description": "A premium hand-tracking creative studio allowing users to draw in the air with neon-soft aesthetics, shape recognition, and gesture control.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
